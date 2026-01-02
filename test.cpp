@@ -13,7 +13,7 @@ int main(int argc, char** argv, char** envp){
     backend = Hyprtoolkit::IBackend::create();
 
     window = Hyprtoolkit::CWindowBuilder::begin()
-                ->preferredSize({900, 900})
+                ->preferredSize({1080, 900})
                 ->minSize({480, 480})
                 ->maxSize({1280,1080})
                 ->appTitle("test")
